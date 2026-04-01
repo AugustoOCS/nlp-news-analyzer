@@ -45,7 +45,7 @@ A plataforma permite extrair, processar e interpretar notícias a partir de múl
 O projeto segue uma arquitetura modular, separando responsabilidades em camadas:
 
 ```text
-newsanalyzer-ai/
+nlp-news-analyzer/
 │
 ├── app.py                    # Entrypoint (Streamlit) e controle de navegação
 │
@@ -111,7 +111,7 @@ newsanalyzer-ai/
 
 ```bash
 git clone <repository-url>
-cd newsanalyzer-ai
+cd nlp-news-analyzer
 pip install -r requirements.txt
 ```
 
@@ -180,7 +180,7 @@ The platform enables users to extract, process, and interpret news from multiple
 The project follows a modular architecture:
 
 ```text
-newsanalyzer-ai/
+nlp-news-analyzer/
 ├── app.py
 ├── views/
 ├── pipeline/
@@ -221,7 +221,7 @@ newsanalyzer-ai/
 
 ```bash
 git clone <repository-url>
-cd newsanalyzer-ai
+cd nlp-news-analyzer
 pip install -r requirements.txt
 streamlit run app.py
 ```
